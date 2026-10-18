@@ -1,16 +1,82 @@
-# React + Vite
+# R#  Music-Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Inklidox Music is a React-based music library application built with Vite. Users can register and log in, add songs, browse a responsive collection, search songs by name, and persist data in the browser using LocalStorage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- User registration and login with LocalStorage
+- Add songs with name, artist, YouTube URL, and image URL
+- Browse songs using responsive cards
+- Search songs by name
+- Delete songs and persist changes locally
+- Pagination on the music management page
+- Responsive layout with reusable header, sidebar, and song card components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React 19
+- Vite
+- JavaScript (ES6+)
+- React Router
+- React Icons
+- Tailwind CSS
+- LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+src/
+├── components/   # Header, layout, sidebar, and song card components
+├── pages/        # Home, login, register, and music pages
+├── utils/        # Authentication and song LocalStorage helpers
+├── App.jsx       # Application routes
+└── main.jsx      # React entry point
+```
+
+## Available Routes
+
+- `/` — Login page
+- `/register` — Registration page
+- `/home` — Song browsing page
+- `/music` — Song management page
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## Other Commands
+
+```bash
+npm run build   # Create a production build
+npm run lint    # Run ESLint
+```
+
+## LocalStorage Data
+
+- `users` — registered users
+- `currentUser` — current login session
+- `songs` — saved music entries
+
+## Future Improvements
+
+- Add edit functionality to the music interface
+- Add protected routes
+- Add delete confirmation
+- Add playlists and favorites
+- Replace LocalStorage with a backend database
+
+## Author
+
+Salamonraja P  
+LinkedIn: [https://www.linkedin.com/in/salamonrajap/](https://www.linkedin.com/in/salamonrajap/)
+
+## License
+
+This project is intended for educational purposes.
